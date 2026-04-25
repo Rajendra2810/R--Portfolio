@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajendra Sahoo | Portfolio</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+    <!-- Dynamic Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <div class="loader-text">INITIALIZING NEXUS...</div>
+        </div>
+    </div>
+
+    <!-- Premium UI Elements -->
+    <div id="particles-js"></div>
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+    <div class="scroll-progress"></div>
+    
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">♡𝑅𝒶𝒿𝑒𝓃𝒹𝓇𝒶♡</a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <div class="mobile-toggle" id="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home">
+        <div class="container home-container">
+            <div class="home-content reveal-left">
+                <h3 class="greeting">Hello, World!</h3>
+                <h1 class="heading">Hi, I'm <span class="highlight" id="profile-name">Rajendra Sahoo</span></h1>
+                <h2 class="typing-text">I am a <span class="typed-text"></span><span class="cursor">&nbsp;</span></h2>
+                <p class="description" id="profile-description">
+                    Aspiring Software Developer with a strong foundation in C, Python, Java, Data Structures, and SQL.
+                    Ready to build responsive web applications and tackle complex problems.
+                </p>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-primary" id="resume-link">
+                        <i id="resume-icon" class="fas fa-file-download"></i> <span id="resume-text">Download
+                            Resume</span>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://github.com/Rajendra2810" target="_blank" aria-label="GitHub" id="home-github"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/rajendra-sahoo" target="_blank" aria-label="LinkedIn"
+                        id="home-linkedin"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:bikram1285@gmail.com" aria-label="Email" id="home-email"><i
+                            class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="home-img reveal-right">
+                <div class="profile-wrapper">
+                    <div class="img-container">
+                        <!-- Profile image -->
+                        <img id="profile-img" src="R photo.jpg" alt="Rajendra Sahoo Profile">
+                    </div>
+                    <button id="edit-profile-btn" class="edit-btn" aria-label="Edit Profile" title="Edit Profile">
+                        <i class="fas fa-pencil-alt"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title reveal-up gradient-text-animated">About <span class="highlight">Me</span></h2>
+            <div class="about-container">
+                <div class="about-text reveal-left">
+                    <p class="summary" id="profile-about">
+                        Computer Science graduate with strong knowledge of C, Python, Java, Data Structures, and SQL.
+                        Skilled in HTML, CSS, and JavaScript for building responsive web applications. Strong
+                        problem-solving ability and eagerness to grow as a software professional.
+                    </p>
+                    <ul class="personal-info">
+                        <li><strong>Email:</strong> <span id="about-email">bikram1285@gmail.com</span></li>
+                        <li><strong>Phone:</strong> <span id="about-phone">+91 7978911787</span></li>
+                    </ul>
+                    <div class="github-stats" id="github-stats">
+                        <!-- Stats will be injected here -->
+                    </div>
+                </div>
+
+                <div class="education-timeline reveal-right">
+                    <h3 class="subsection-title">
+                        <i class="fas fa-graduation-cap"></i> Education
+                        <button id="edit-education-btn" class="edit-btn-small" aria-label="Edit Education"
+                            title="Edit Education">
+                            <i class="fas fa-pencil-alt"></i>
+                        </button>
+                    </h3>
+                    <div class="timeline" id="education-timeline">
+                        <!-- Education items will be dynamically injected here by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title reveal-up gradient-text-animated">
+                My <span class="highlight">Skills</span>
+                <button id="edit-skills-btn" class="edit-btn-small" aria-label="Edit Skills" title="Edit Skills">
+                    <i class="fas fa-pencil-alt"></i>
+                </button>
+            </h2>
+
+            <div class="skills-grid reveal-up glass-card" id="skills-grid">
+                <!-- Skills will be dynamically injected here by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title reveal-up gradient-text-animated">
+                Featured <span class="highlight">Projects</span>
+                <button id="edit-projects-btn" class="edit-btn-small" aria-label="Edit Projects" title="Edit Projects">
+                    <i class="fas fa-pencil-alt"></i>
+                </button>
+            </h2>
+
+            <div class="projects-grid glass-card" id="projects-grid" style="background:transparent; border:none; box-shadow:none;">
+                <!-- Projects will be dynamically injected here by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE & CERTIFICATIONS SECTION -->
+    <section id="experience" class="exp-cert section">
+        <div class="container">
+            <div class="ext-container">
+                <!-- Internships -->
+                <div class="internships reveal-left">
+                    <h2 class="section-title gradient-text-animated">
+                        My <span class="highlight">Internships</span>
+                        <button id="edit-internships-btn" class="edit-btn-small" aria-label="Edit Internships"
+                            title="Edit Internships">
+                            <i class="fas fa-pencil-alt"></i>
+                        </button>
+                    </h2>
+                    <div class="exp-cards border-line" id="internships-grid">
+                        <!-- Internships will be dynamically injected here by JS -->
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="certifications reveal-right">
+                    <h2 class="section-title gradient-text-animated">
+                        My <span class="highlight">Certifications</span>
+                        <button id="edit-certs-btn" class="edit-btn-small" aria-label="Edit Certifications"
+                            title="Edit Certifications">
+                            <i class="fas fa-pencil-alt"></i>
+                        </button>
+                    </h2>
+                    <div class="cert-grid" id="certs-grid">
+                        <!-- Certifications will be dynamically injected here by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header reveal-up"
+                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3rem;">
+                <h2 class="section-title gradient-text-animated" style="margin-bottom: 0;">Get In <span class="highlight">Touch</span></h2>
+                <button id="view-messages-btn" class="btn btn-secondary btn-sm" style="border-style: solid;">
+                    <i class="fas fa-inbox"></i> View Messages
+                </button>
+            </div>
+
+            <div class="contact-container reveal-up">
+                <div class="contact-info">
+                    <h3>Let's talk about everything!</h3>
+                    <p>Don't like forms? Send me an email directly. I'm currently looking for new opportunities.</p>
+
+                    <div class="info-item">
+                        <div class="icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Me</h4>
+                            <span id="contact-email">bikram1285@gmail.com</span>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Call Me</h4>
+                            <span id="contact-phone">+91 7978911787</span>
+                        </div>
+                    </div>
+
+                    <div class="social-icons">
+                        <a href="https://github.com/Rajendra2810" target="_blank" id="contact-github"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/rajendra-sahoo" target="_blank" id="contact-linkedin"><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message <i
+                            class="fas fa-paper-plane"></i></button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDIT PROFILE MODAL -->
+    <div id="edit-modal" class="modal">
+        <div class="modal-content" style="max-height: 90vh; overflow-y: auto;">
+            <div class="modal-header">
+                <h2>Edit Profile</h2>
+                <button class="close-modal" id="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="edit-profile-form">
+                    <div class="form-group form-group-modal">
+                        <label for="edit-name">Name</label>
+                        <input type="text" id="edit-name" required>
+                    </div>
+                    <div class="form-group form-group-modal">
+                        <label for="edit-font">Font Style</label>
+                        <select id="edit-font"
+                            style="width: 100%; padding: 0.8rem; border-radius: 8px; background: var(--bg-alt); color: var(--text-primary); border: 1px solid var(--border-color); cursor: pointer;">
+                            <option value="'Outfit', sans-serif">Modern (Outfit)</option>
+                            <option value="'Inter', sans-serif">Professional (Inter)</option>
+                            <option value="'Syne', sans-serif">Bold / Artistic (Syne)</option>
+                            <option value="'Playfair Display', serif">Elegant (Playfair Display)</option>
+                        </select>
+                    </div>
+                    <div class="form-group form-group-modal">
+                        <label for="edit-description">Intro Description (Home Section)</label>
+                        <textarea id="edit-description" rows="3" required></textarea>
+                    </div>
+                    <div class="form-group form-group-modal">
+                        <label for="edit-about">About Me</label>
+                        <textarea id="edit-about" rows="4" required></textarea>
+                    </div>
+                    <div class="form-group form-group-modal">
+                        <label for="edit-typing">Typing Phrases (Comma Separated)</label>
+                        <input type="text" id="edit-typing" placeholder="Developer, Designer, etc." required>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="form-group form-group-modal">
+                            <label for="edit-email">Email</label>
+                            <input type="email" id="edit-email" required>
+                        </div>
+                        <div class="form-group form-group-modal">
+                            <label for="edit-phone">Phone</label>
+                            <input type="text" id="edit-phone" required>
+                        </div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="form-group form-group-modal">
+                            <label for="edit-github">GitHub URL</label>
+                            <input type="url" id="edit-github" required>
+                        </div>
+                        <div class="form-group form-group-modal">
+                            <label for="edit-linkedin">LinkedIn URL</label>
+                            <input type="url" id="edit-linkedin" required>
+                        </div>
+                    </div>
+                    <div class="form-group form-group-modal">
+                        <label>Resume Management</label>
+                        <div id="resume-status-bar"
+                            style="background: rgba(var(--accent-rgb), 0.1); padding: 0.8rem; border-radius: 8px; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; border: 1px solid var(--border-color);">
+                            <span id="resume-status-text" style="font-size: 0.9rem; color: var(--text-primary);">Using:
+                                <span style="color: var(--accent-color);">Default Link</span></span>
+                            <div style="display: flex; gap: 0.5rem;">
+                                <button type="button" id="preview-resume-btn" class="btn btn-secondary btn-sm"
+                                    title="Preview Resume"><i class="fas fa-eye"></i></button>
+                                <button type="button" id="clear-resume-btn" class="btn btn-secondary btn-sm"
+                                    style="color: #ef4444; border-color: #ef4444;" title="Clear Uploaded File"><i
+                                        class="fas fa-trash-alt"></i></button>
+                            </div>
+                        </div>
+
+                        <label for="edit-resume" style="font-size: 0.85rem; color: var(--text-secondary);">Resume
+                            URL</label>
+                        <input type="url" id="edit-resume" placeholder="https://drive.google.com/..."
+                            style="margin-bottom: 1rem;">
+
+                        <label for="edit-resume-file" class="file-label" style="margin-bottom: 0;">
+                            <i class="fas fa-file-pdf"></i> Upload New File
+                        </label>
+                        <input type="file" id="edit-resume-file" accept=".pdf,.doc,.docx" class="file-input">
+                    </div>
+                    <div class="form-group form-group-modal">
+                        <label for="edit-formspree">Formspree Endpoint (Optional for Email Notifications)</label>
+                        <input type="url" id="edit-formspree" placeholder="https://formspree.io/f/your-id">
+                        <small class="form-help">Get yours at <a href="https://formspree.io" target="_blank"
+                                style="color: var(--accent-color);">formspree.io</a></small>
+                    </div>
+                    <div class="form-group form-group-modal">
+                        <label for="edit-image" class="file-label">
+                            <i class="fas fa-cloud-upload-alt"></i> Upload New Picture
+                        </label>
+                        <input type="file" id="edit-image" accept="image/*" class="file-input">
+                        <small class="form-help">Max size 2MB (Saved locally in your browser)</small>
+                        <img id="image-preview" src="" alt="Preview"
+                            style="display:none; max-width: 100px; margin-top: 10px; border-radius: 5px;">
+                    </div>
+                    <div class="modal-actions" style="display: flex; justify-content: space-between; align-items: center; margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+                        <p style="font-size: 0.8rem; color: var(--text-secondary); opacity: 0.7; margin-bottom: 0;"><i class="fas fa-check-circle"></i> Changes are saved automatically</p>
+                        <div style="display: flex; gap: 1rem;">
+                            <button type="button" id="reset-profile-btn" class="btn btn-secondary" style="padding: 0.6rem 1rem; border-color: #ef4444; color: #ef4444;">
+                                <i class="fas fa-undo"></i> Reset All
+                            </button>
+                            <button type="button" id="save-profile-btn" class="btn btn-primary" style="padding: 0.6rem 1.5rem;">
+                                <i class="fas fa-save"></i> Save Changes
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- EDIT EDUCATION MODAL -->
+    <div id="edit-education-modal" class="modal">
+        <div class="modal-content" style="max-height: 90vh; overflow-y: auto;">
+            <div class="modal-header">
+                <h2>Edit Education</h2>
+                <button class="close-modal" id="close-education-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="edit-education-form">
+                    <div id="education-inputs-container">
+                        <!-- Dynamic inputs will be injected here -->
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="add-education-btn"
+                        style="width: 100%; margin-top: 1rem; border-style: dashed;">
+                        <i class="fas fa-plus"></i> Add New Education
+                    </button>
+                    <div class="modal-actions">
+                        <p style="font-size: 0.8rem; color: var(--text-secondary); opacity: 0.7;"><i class="fas fa-check-circle"></i> Changes are saved automatically</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW MESSAGES MODAL -->
+    <div id="messages-modal" class="modal">
+        <div class="modal-content" style="max-width: 800px; width: 95%;">
+            <div class="modal-header">
+                <h2><i class="fas fa-inbox"></i> Message Inbox</h2>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <button id="clear-inbox-btn" class="btn btn-secondary btn-sm"
+                        style="color: #ef4444; border-color: #ef4444;">Clear All</button>
+                    <button class="close-modal" id="close-messages-modal">&times;</button>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div id="messages-container" class="messages-container">
+                    <!-- Messages will be injected here -->
+                    <div class="no-messages">Your inbox is empty.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="edit-skills-modal" class="modal">
+        <div class="modal-content" style="max-height: 90vh; overflow-y: auto;">
+            <div class="modal-header">
+                <h2>Edit Skills</h2>
+                <button class="close-modal" id="close-skills-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="edit-skills-form">
+
+                    <h3 class="skill-modal-title">Programming</h3>
+                    <div id="programming-inputs-container"></div>
+                    <button type="button" class="btn btn-secondary btn-sm"
+                        onclick="addSkillInputGroup('programming-inputs-container')"><i class="fas fa-plus"></i>
+                        Add</button>
+
+                    <h3 class="skill-modal-title" style="margin-top: 1.5rem;">Web Development</h3>
+                    <div id="web-inputs-container"></div>
+                    <button type="button" class="btn btn-secondary btn-sm"
+                        onclick="addSkillInputGroup('web-inputs-container')"><i class="fas fa-plus"></i> Add</button>
+
+                    <h3 class="skill-modal-title" style="margin-top: 1.5rem;">Database & Core</h3>
+                    <div id="database-inputs-container"></div>
+                    <button type="button" class="btn btn-secondary btn-sm"
+                        onclick="addSkillInputGroup('database-inputs-container')"><i class="fas fa-plus"></i>
+                        Add</button>
+
+                    <h3 class="skill-modal-title" style="margin-top: 1.5rem;">Tools</h3>
+                    <div class="form-group-modal">
+                        <label>Comma Separated List</label>
+                        <textarea id="tools-input" rows="3" placeholder="VS Code, Git, MySQL Workbench..."></textarea>
+                    </div>
+
+                    <div class="modal-actions" style="margin-top: 2rem;">
+                        <p style="font-size: 0.8rem; color: var(--text-secondary); opacity: 0.7;"><i class="fas fa-check-circle"></i> Changes are saved automatically</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- EDIT PROJECTS MODAL -->
+    <div id="edit-projects-modal" class="modal">
+        <div class="modal-content" style="max-height: 90vh; overflow-y: auto; max-width: 800px;">
+            <div class="modal-header">
+                <h2>Edit Projects</h2>
+                <button class="close-modal" id="close-projects-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="edit-projects-form">
+                    <div id="projects-inputs-container">
+                        <!-- Dynamic inputs will be injected here -->
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="add-project-btn"
+                        style="width: 100%; margin-top: 1rem; border-style: dashed;">
+                        <i class="fas fa-plus"></i> Add New Project
+                    </button>
+                    <div class="modal-actions">
+                        <p style="font-size: 0.8rem; color: var(--text-secondary); opacity: 0.7;"><i class="fas fa-check-circle"></i> Changes are saved automatically</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW PROJECT MODAL -->
+    <div id="view-project-modal" class="modal">
+        <div class="modal-content" style="max-width: 700px; max-height: 90vh; overflow-y: auto;">
+            <div class="modal-header">
+                <h2 id="view-project-title">Project Title</h2>
+                <button class="close-modal" id="close-view-project-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <img id="view-project-img" src="" alt="Project Image"
+                    style="width: 100%; max-height: 400px; object-fit: cover; border-radius: 8px; margin-bottom: 1.5rem;">
+                <div class="project-tags" id="view-project-tags"
+                    style="margin-bottom: 1.5rem; justify-content: flex-start; gap: 0.5rem; display: flex; flex-wrap: wrap;">
+                </div>
+                <div id="view-project-description"
+                    style="line-height: 1.8; color: var(--text-secondary); white-space: pre-line;">
+                    <!-- Detailed description goes here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- EDIT INTERNSHIPS MODAL -->
+    <div id="edit-internships-modal" class="modal">
+        <div class="modal-content" style="max-height: 90vh; overflow-y: auto;">
+            <div class="modal-header">
+                <h2>Edit Internships</h2>
+                <button class="close-modal" id="close-internships-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="edit-internships-form">
+                    <div id="internships-inputs-container">
+                        <!-- Dynamic inputs will be injected here -->
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="add-internship-btn"
+                        style="width: 100%; margin-top: 1rem; border-style: dashed;">
+                        <i class="fas fa-plus"></i> Add New Internship
+                    </button>
+                    <div class="modal-actions">
+                        <p style="font-size: 0.8rem; color: var(--text-secondary); opacity: 0.7;"><i class="fas fa-check-circle"></i> Changes are saved automatically</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW PROJECT MODAL (ENHANCED) -->
+    <div id="project-detail-modal" class="modal">
+        <div class="modal-content glass-card project-modal-content">
+            <div class="modal-header">
+                <h2 id="modal-project-title">Project Title</h2>
+                <button class="close-modal" id="close-project-detail">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="project-modal-grid">
+                    <div class="project-modal-image">
+                        <img id="modal-project-img" src="" alt="Project Preview">
+                    </div>
+                    <div class="project-modal-info">
+                        <div class="project-tags" id="modal-project-tags"></div>
+                        <p id="modal-project-description"></p>
+                        <div class="project-modal-links">
+                            <a href="#" id="modal-project-github" class="btn btn-secondary btn-sm" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" id="modal-project-live" class="btn btn-primary btn-sm" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RESUME PREVIEW MODAL -->
+    <div id="resume-preview-modal" class="modal">
+        <div class="modal-content glass-card resume-modal-content">
+            <div class="modal-header">
+                <h2>Resume Preview</h2>
+                <button class="close-modal" id="close-resume-preview">&times;</button>
+            </div>
+            <div class="modal-body">
+                <iframe id="resume-iframe" src="" width="100%" height="600px" style="border: none; border-radius: 8px;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- EDIT CERTS MODAL -->
+    <div id="edit-certs-modal" class="modal">
+        <div class="modal-content" style="max-height: 90vh; overflow-y: auto;">
+            <div class="modal-header">
+                <h2>Edit Certifications</h2>
+                <button class="close-modal" id="close-certs-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="edit-certs-form">
+                    <div id="certs-inputs-container">
+                        <!-- Dynamic inputs will be injected here -->
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="add-cert-btn"
+                        style="width: 100%; margin-top: 1rem; border-style: dashed;">
+                        <i class="fas fa-plus"></i> Add New Certification
+                    </button>
+                    <div class="modal-actions">
+                        <p style="font-size: 0.8rem; color: var(--text-secondary); opacity: 0.7;"><i class="fas fa-check-circle"></i> Changes are saved automatically</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Rajendra Sahoo | All Rights Reserved</p>
+            <div class="visitor-counter">
+                <i class="fas fa-users"></i> <span id="visitor-count">1</span> Visitors Secured
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot (Nexus-7) -->
+    <div class="chatbot-container" id="chatbot">
+        <div class="chatbot-header">
+            <div class="bot-info">
+                <div class="bot-status"></div>
+                <span>Nexus-7 AI</span>
+            </div>
+            <button class="close-chat" id="close-chat"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-messages" id="chat-messages">
+            <div class="message bot">
+                Hello! I'm Nexus-7, Rajendra's AI assistant. How can I help you today?
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chat-input" placeholder="Ask about Rajendra...">
+            <button id="send-chat"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    <button class="chatbot-toggle" id="chatbot-toggle">
+        <i class="fas fa-robot"></i>
+    </button>
+
+    <!-- CDNs -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
